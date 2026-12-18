@@ -21,7 +21,7 @@ public class CustomerProfile {
     private CustomerProfileService customerProfileService;
 
     @PostMapping("/profile")
-//    @PreAuthorize("hasRole('GENERAL_USER')")
+    @PreAuthorize("hasRole('CLIENT')")
     public ResponseEntity<CustomerProfileRequest> createCustomerProfile(@RequestBody CustomerProfileRequest request) {
         // Implementation for creating customer profile
         CustomerProfileRequest customerProfileRequest = customerProfileService.createCustomerProfile(request);

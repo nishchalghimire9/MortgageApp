@@ -18,11 +18,11 @@ public class CustomerProfile {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
-    @Column(name = "profile_id", updatable = false, nullable = false)
-    private UUID ProfileID;
+    @Column(name = "customer_id", updatable = false, nullable = false)
+    private UUID customerId;
 
-    @Column(name = "auth_user_id", nullable = false, unique = true)
-    private UUID UserId;
+    @Column(name = "user_id", nullable = false, unique = true)
+    private UUID userId;
 
     @Column(name = "first_name", nullable = false)
     private String firstName;
@@ -37,4 +37,3 @@ public class CustomerProfile {
     private String phone;
 
 }
-
